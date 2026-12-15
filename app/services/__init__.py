@@ -12,7 +12,7 @@ from app.services.cleanup_service import (
     cleanup_expired_containers
 )
 
-all = [
+__all__ = [
     "run_container",
     "list_user_containers",
     "stop_container",
