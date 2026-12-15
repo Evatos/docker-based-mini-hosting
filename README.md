@@ -22,9 +22,9 @@
 
 ### Локально
 ```bash
-p .env.example .env  # fill your SECRET_KEY
+cp .env.example .env  # fill your SECRET_KEY
 pip install fastapi uvicorn docker
-uvicorn main:app --reload --port 5000
+uvicorn app.main:app --reload --port 5000
 ```
 
 ### Через Docker Compose (Linux / WSL2)
